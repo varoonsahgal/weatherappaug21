@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "6S5/FIr0sW9Ry79mhCGCvcMJ7+zikHiEfk1I53PyX99VFUp0HiHTccT5oD569StToSW/K2m3RkQjU5AEgrdgMg==",
+  "success": true,
+  "projectFilePath": "/Users/varoonsahgal/weatherappaug21/WeatherConsoleApp/src/WeatherConsoleApp/WeatherConsoleApp.csproj",
+  "expectedPackageFiles": [
+    "/Users/varoonsahgal/.nuget/packages/newtonsoft.json/13.0.1/newtonsoft.json.13.0.1.nupkg.sha512",
+    "/Users/varoonsahgal/.nuget/packages/system.net.http.json/6.0.0/system.net.http.json.6.0.0.nupkg.sha512",
+    "/Users/varoonsahgal/.nuget/packages/system.runtime.compilerservices.unsafe/6.0.0/system.runtime.compilerservices.unsafe.6.0.0.nupkg.sha512",
+    "/Users/varoonsahgal/.nuget/packages/system.text.encodings.web/6.0.0/system.text.encodings.web.6.0.0.nupkg.sha512",
+    "/Users/varoonsahgal/.nuget/packages/system.text.json/6.0.0/system.text.json.6.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
